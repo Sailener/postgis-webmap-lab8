@@ -1,0 +1,12 @@
+{
+  "studentNumber": 15,
+  "variantRadiusM": 450,
+  "variantEpsM": 125,
+  "apiAndBrowserChecks": 27,
+  "serverFailureChecksPassed": true,
+  "requiredScreenshotsPresent": true,
+  "allReportSectionsAndLinksPresent": true,
+  "noCodeComments": true,
+  "packageLockMatches": true,
+  "allPassed": true
+}

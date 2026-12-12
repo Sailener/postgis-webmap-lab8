@@ -1,0 +1,52 @@
+{
+  "studentNumber": 15,
+  "radiusM": 450,
+  "epsM": 125,
+  "clusters": {
+    "50": {
+      "total": 655,
+      "clusters": 38,
+      "noise": 350,
+      "biggest": 33
+    },
+    "75": {
+      "total": 655,
+      "clusters": 37,
+      "noise": 203,
+      "biggest": 41
+    },
+    "100": {
+      "total": 655,
+      "clusters": 33,
+      "noise": 125,
+      "biggest": 46
+    },
+    "125": {
+      "total": 655,
+      "clusters": 29,
+      "noise": 79,
+      "biggest": 81
+    },
+    "200": {
+      "total": 655,
+      "clusters": 10,
+      "noise": 19,
+      "biggest": 536
+    }
+  },
+  "within": {
+    "300": {
+      "total": 33
+    },
+    "450": {
+      "total": 76
+    }
+  },
+  "swappedCoordinates": {
+    "total": 0
+  },
+  "areas": {
+    "count": 48,
+    "universityArea": 50318
+  }
+}

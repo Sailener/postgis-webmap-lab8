@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #23332f; font: 14px/1.5 system-ui, sans-serif; background: #f5f7f5; }
+main { display: grid; grid-template-columns: minmax(0, 1fr) 340px; height: 100dvh; }
+#map { min-height: 0; }
+#panel { overflow-y: auto; padding: 24px; background: #fff; border-left: 1px solid #dfe7e0; }
+.eyebrow { font-size: 11px; font-weight: 650; color: #537365; }
+h1 { margin: 8px 0; font-size: 25px; letter-spacing: -.6px; }
+header p, .hint { color: #63726a; }
+#panel section { padding: 17px 0; border-top: 1px solid #e7ece8; margin-top: 18px; }
+h2 { font-size: 17px; margin: 0 0 12px; }
+#panel label { display: block; font-size: 12px; font-weight: 650; margin-bottom: 6px; }
+#panel select, #panel input, #panel button { font: inherit; border-radius: 6px; border: 1px solid #bacac0; min-height: 38px; }
+#eps { width: 100%; padding: 7px; background: #fff; }
+.radius-controls { display: flex; gap: 7px; }
+#radius { width: 82px; padding: 7px; }
+#university { flex: 1; background: #256448; color: #fff; cursor: pointer; border-color: #256448; padding: 6px 9px; font-size: 12px; }
+#university:hover { background: #184b35; }
+#panel button:focus-visible, #panel select:focus-visible, #panel input:focus-visible { outline: 3px solid #a7d8bb; outline-offset: 2px; }
+#clusterInfo, #withinInfo { padding: 10px 12px; background: #eff5ef; border-radius: 6px; font-size: 13px; }
+[data-state="error"] { color: #9c2929; background: #fff0ef !important; }
+#withinList { padding-left: 20px; font-size: 12px; }
+#withinList li { padding: 4px 0; }
+footer { color: #65756a; font-size: 11px; padding-top: 16px; border-top: 1px solid #e7ece8; }
+a { color: #256448; }
+.map-legend { background: rgba(255,255,255,.96); padding: 11px 14px; border-radius: 7px; box-shadow: 0 1px 5px #0003; font: 11px/1.65 system-ui,sans-serif; max-width: 250px; }
+.map-legend strong { display: block; margin-bottom: 5px; }
+.map-legend i { display: inline-block; vertical-align: middle; width: 11px; height: 11px; margin-right: 7px; border: 2px solid; }
+.map-legend .dot { border-radius: 50%; }
+.map-legend .ring { border-color: #0c487d; border-radius: 50%; background: transparent; }
+.map-legend small { display: block; color: #596960; margin-top: 5px; }
+@media (max-width: 700px) { main { grid-template-columns: 1fr; grid-template-rows: 58dvh auto; height: auto; } #map { height: 58dvh; } #panel { border: 0; padding: 18px; } .map-legend { font-size: 10px; padding: 7px 10px; } }

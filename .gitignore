@@ -1,0 +1,4 @@
+node_modules/
+.env
+*.log
+lab7_seed.sql

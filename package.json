@@ -1,0 +1,14 @@
+{
+  "name": "lab8-webmap",
+  "version": "1.0.0",
+  "description": "ЛПЗ №8: веб-карта поверх бази PostGIS з роботи №7",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "pg": "^8.13.0"
+  }
+}

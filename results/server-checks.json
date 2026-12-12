@@ -1,0 +1,7 @@
+{
+  "duplicatePortHandled": true,
+  "unavailableDatabaseReturnsJson500": true,
+  "serverSurvivesQueryErrors": true,
+  "originalDatabaseNotStopped": true,
+  "allPassed": true
+}

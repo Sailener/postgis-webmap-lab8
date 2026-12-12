@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вебкарта району — робота №8</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+  <main>
+    <div id="map" aria-label="Карта району університету"></div>
+    <aside id="panel">
+      <header><span class="eyebrow">Лабораторна робота №8 · студент №15</span><h1>Вебкарта району</h1><p>Парки, заклади та об'єкти поблизу обраної точки.</p></header>
+      <section>
+        <h2>Кластери закладів</h2>
+        <label for="eps">Відстань між сусідами, eps</label>
+        <select id="eps"><option value="50">50 м</option><option value="75">75 м</option><option value="100">100 м</option><option value="125" selected>125 м — мій варіант</option><option value="200">200 м</option></select>
+        <p id="clusterInfo" role="status" aria-live="polite">Завантаження закладів…</p>
+      </section>
+      <section>
+        <h2>Пошук у радіусі</h2>
+        <label for="radius">Радіус, м</label>
+        <div class="radius-controls"><input id="radius" type="number" value="450" min="1" step="10"><button id="university" type="button">Від університету</button></div>
+        <p class="hint">Або клацніть на карті, щоб обрати інший центр.</p>
+        <p id="withinInfo" role="status" aria-live="polite">Оберіть точку для пошуку.</p>
+        <ol id="withinList"></ol>
+      </section>
+      <p id="areasInfo" class="hint" role="status"></p>
+      <footer>Площі, відстані й кластери обчислює PostGIS.<br>Дані: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap, ODbL</a>.</footer>
+    </aside>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

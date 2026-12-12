@@ -1,0 +1,88 @@
+{
+  "checks": [
+    "Areas GeoJSON and area match PostGIS",
+    "Clusters eps=50 match database",
+    "Clusters eps=75 match database",
+    "Clusters eps=100 match database",
+    "Clusters eps=125 match database",
+    "Clusters eps=200 match database",
+    "Cluster input rejects missing, nonfinite, zero, negative and duplicate values",
+    "Within r=300 matches database and nearest order",
+    "Within r=450 matches database and nearest order",
+    "Within validation and benign injection string return 400",
+    "Swapped coordinates return valid empty collection without an error",
+    "Map loads 48 polygons, 655 points and visible attribution",
+    "UI eps=50 replaces points and shows correct counts",
+    "UI eps=200 replaces points and shows correct counts",
+    "UI eps=125 replaces points and shows correct counts",
+    "UI eps=75 replaces points and shows correct counts",
+    "UI eps=100 replaces points and shows correct counts",
+    "University r=300 shows 33 rings, ten nearest and a 300-metre circle",
+    "University variant radius 450 agrees with lab 7 and is captured",
+    "Empty radius shows server error and removes stale results",
+    "Clicking the map sends the selected coordinates and redraws results",
+    "All three overlay toggles hide and restore their layers",
+    "Polygon popup shows database area",
+    "Older cluster response cannot overwrite a newer selection",
+    "Names are escaped in tooltips, popups and nearest list without editing database",
+    "Server error appears in the map panel",
+    "Mobile viewport keeps controls and attribution visible"
+  ],
+  "api": {
+    "50": {
+      "total": 655,
+      "clusters": 38,
+      "noise": 350,
+      "biggest": 33
+    },
+    "75": {
+      "total": 655,
+      "clusters": 37,
+      "noise": 203,
+      "biggest": 41
+    },
+    "100": {
+      "total": 655,
+      "clusters": 33,
+      "noise": 125,
+      "biggest": 46
+    },
+    "125": {
+      "total": 655,
+      "clusters": 29,
+      "noise": 79,
+      "biggest": 81
+    },
+    "200": {
+      "total": 655,
+      "clusters": 10,
+      "noise": 19,
+      "biggest": 536
+    },
+    "radius300": {
+      "total": 33,
+      "firstName": "Sense Bank",
+      "firstDistanceM": 56
+    },
+    "radius450": {
+      "total": 76,
+      "firstName": "Sense Bank",
+      "firstDistanceM": 56
+    },
+    "swappedCoordinates": {
+      "status": 200,
+      "total": 0
+    }
+  },
+  "browser": {
+    "circle": {
+      "metres": 300,
+      "pixels": 98.68708223477006,
+      "zoom": 15,
+      "rings": 33,
+      "expectedPixels": 98.57665166057038
+    },
+    "pageErrors": []
+  },
+  "allPassed": true
+}
